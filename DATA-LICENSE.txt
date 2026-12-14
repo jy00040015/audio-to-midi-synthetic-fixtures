@@ -1,0 +1,5 @@
+CC0 1.0 Universal
+
+The WAV, MIDI, and CSV data in this repository are dedicated to the public domain under CC0 1.0 Universal. To the extent possible under law, the authors waive all copyright and related or neighboring rights to these data.
+
+Full legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
